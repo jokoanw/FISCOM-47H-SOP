@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>FISCOM INTELLIGENCE SYSTEM</title>
+    <title>FISCOM SOP SYSTEM</title>
     <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet">
     <style>
         :root {
@@ -212,7 +212,7 @@
     <div class="header">
         <div class="title">
             <span>SYSTEM: FISCOM 1447 H</span>
-            <h1>Mission Control Dashboard</h1>
+            <h1>SOP FISCOM 47 H</h1>
         </div>
         <div class="clock-container">
             <div class="clock" id="live-clock">00:00:00</div>
@@ -255,8 +255,8 @@
 
         // Data SOP
         const missions = [
-            { time: "07.00 - 07.30", id: "INIT-ALPHA", act: "SYSTEM INITIALIZATION (Briefing)", pic: "ALL CREW", sop: "(1) Seluruh Panitia berkumpul. (2) Sinkronisasi jam. (3) Cek mental." },
-            { time: "07.30 - 08.00", id: "GATE-OPEN", act: "CHECK-IN PROTOCOL (Registrasi)", pic: "FRONTLINE", sop: "(1) Verifikasi peserta. (2) Presensi. (3) Cegah antrean (bottleneck)." },
+            { time: "07.00 - 07.30", id: "INIT-ALPHA", act: "SYSTEM INITIALIZATION (Briefing)", pic: "PANITIA", sop: "(1) Seluruh Panitia berkumpul. (2) Sinkronisasi jam. (3) Cek mental." },
+            { time: "07.30 - 08.00", id: "GATE-OPEN", act: "CHECK-IN PROTOCOL (Registrasi)", pic: "SEKRETARIS", sop: "(1) Verifikasi peserta. (2) Presensi. (3) Cegah antrean (bottleneck)." },
             { time: "08.00 - 08.10", id: "LNCH-001", act: "MAIN LAUNCH (Pembukaan)", pic: "MC (FLIGHT DIR)", sop: "(1) Mic Check. (2) Fokus audiens 100%. (3) Tone: Semangat." },
             { time: "08.10 - 08.20", id: "FREQ-HOLY", act: "AUDIO UPLINK (Tilawah)", pic: "PANITIA", sop: "(1) Sound jernih no feedback. (2) Suasana khidmat." },
             { time: "08.20 - 08.50", id: "CMD-SPEECH", act: "COMMANDER BRIEFINGS", pic: "Ketua, Pembina, Takmir", sop: "(1) 08:20 Ketua PAR. (2) 08:30 Pembina. (3) 08:40 Takmir. (4) Kode waktu 1 menit." },
@@ -266,9 +266,9 @@
             { time: "09.55 - 10.05", id: "PREP-STORY", act: "RECONFIGURATION PHASE 2", pic: "LOGISTICS", sop: "(1) Cek mic stand/clip-on. (2) Atur lighting." },
             { time: "10.05 - 11.17", id: "NARR-MODE", act: "PAYLOAD: STORY (Presentasi 1-10)", pic: "TIME KEEPER", sop: "(1) Durasi 7 menit/org. (2) Transisi maks 30 detik." },
             { time: "11.17 - 11.30", id: "COOL-DOWN", act: "SYSTEM REFRESH II (Ice Breaking)", pic: "MC (FLIGHT DIR)", sop: "(1) Engagement sebelum jeda panjang." },
-            { time: "11.30 - 12.30", id: "SYS-IDLE", act: "RECHARGE CYCLE (ISHOMA)", pic: "ALL CREW", sop: "(1) Gantian sholat/makan. (2) Venue tetap dijaga." },
-            { time: "12.30 - 13.30", id: "CALC-MODE", act: "DATA PROCESSING (Rekap Nilai)", pic: "JURI & CREW", sop: "(1) Hening. (2) Cross-check nilai 2x (akurasi mutlak)." },
-            { time: "13.40 - 14.00", id: "AWRD-SEQ", act: "MISSION REPORT (Pengumuman)", pic: "MC, CREW, PERKAP", sop: "(1) Cek urutan piala. (2) Musik victory standby." },
+            { time: "11.30 - 12.30", id: "SYS-IDLE", act: "RECHARGE CYCLE (ISHOMA)", pic: "KONSUMSI", sop: "(1) Gantian sholat/makan. (2) Venue tetap dijaga. (3) Membagikan konsumsi" },
+            { time: "12.30 - 13.30", id: "CALC-MODE", act: "DATA PROCESSING (Rekap Nilai)", pic: "JURI, SEKRETARIS, PJ", sop: "(1) Hening. (2) Cross-check nilai 2x (akurasi mutlak)." },
+            { time: "13.40 - 14.00", id: "AWRD-SEQ", act: "MISSION REPORT (Pengumuman)", pic: "MC, PANITIA, PERKAP", sop: "(1) Cek urutan piala. (2) Musik victory standby." },
             { time: "14.00 - 14.15", id: "SHUT-DOWN", act: "MISSION COMPLETE (Penutupan)", pic: "MEDIA", sop: "(1) Foto bersama. (2) Zero Waste Protocol (Bersih-bersih)." }
         ];
 
